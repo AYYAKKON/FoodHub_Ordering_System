@@ -1,0 +1,721 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Background */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card */
+.login-box {
+  background: #ffffff;
+  width: 380px;
+  padding: 35px 30px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.6s ease;
+}
+
+/* Heading */
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+  font-weight: 600;
+}
+
+/* Inputs */
+.login-box input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.login-box input:focus {
+  outline: none;
+  border-color: #ff7a18;
+  box-shadow: 0 0 0 2px rgba(255, 122, 24, 0.15);
+}
+
+/* Button */
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #ff7a18, #ff9f1a);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-box button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(255, 122, 24, 0.35);
+}
+
+/* Link text */
+.link {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 14px;
+  color: #ff7a18;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile responsive */
+@media (max-width: 420px) {
+  .login-box {
+    width: 90%;
+    padding: 30px 20px;
+  }
+}
+
+.link {
+  color: #ff6600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.link span {
+  font-weight: 600;
+  margin-left: 5px;
+}
+/* CUSTOMER PAGE BACKGROUND */
+.customer-page {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #fff5ec, #ffe6cc);
+  padding: 60px 30px;
+}
+
+/* Title Section */
+.page-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #2d2d2d;
+}
+
+.page-subtitle {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 16px;
+  color: #666;
+}
+/* ---------- HISTORY PAGE FULL SCREEN ---------- */
+.history-page {
+  min-height: 100vh;
+  width: 100%;
+  padding: 40px 60px;
+  background: linear-gradient(120deg, #fff5ec, #ffe2c6);
+}
+
+/* Page title */
+.history-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2d2d2d;
+  margin-bottom: 35px;
+}
+
+/* Orders grid – full width */
+.history-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* Order card */
+.history-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(6px);
+  padding: 22px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.history-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.2);
+}
+
+/* Food name */
+.history-card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+/* Details */
+.history-card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+/* Status badge */
+.status {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Status colors */
+.status.pending {
+  background: #ffeaa7;
+  color: #d35400;
+}
+
+.status.confirmed {
+  background: #c8f7c5;
+  color: #27ae60;
+}
+
+.status.cancelled {
+  background: #f8c4c4;
+  color: #c0392b;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .history-page {
+    padding: 30px 20px;
+  }
+
+  .history-title {
+    font-size: 26px;
+  }
+}
+/* ---------- CUSTOMER PAGE FULL SCREEN ---------- */
+.customer-page {
+  min-height: 100vh;
+  width: 100%;
+  padding: 50px 60px;
+  background: linear-gradient(120deg, #fff5ec, #ffe2c6);
+}
+
+/* Title */
+.page-title {
+  font-size: 34px;
+  font-weight: 700;
+  color: #2d2d2d;
+  margin-bottom: 8px;
+}
+
+/* Subtitle */
+.page-subtitle {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* History Button */
+.history-btn-wrap {
+  margin-bottom: 40px;
+}
+
+.history-btn {
+  padding: 10px 26px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #ff7a18, #ff9f1a);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.history-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(255, 122, 24, 0.4);
+}
+
+/* Hotel Grid */
+.hotel-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 35px;
+}
+
+/* Hotel Card */
+.hotel-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(6px);
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hotel-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.22);
+}
+
+/* Hotel Image */
+.hotel-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+/* Hotel Info */
+.hotel-info {
+  padding: 22px;
+}
+
+.hotel-info h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.hotel-info p {
+  font-size: 14px;
+  color: #777;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .customer-page {
+    padding: 35px 20px;
+  }
+
+  .page-title {
+    font-size: 28px;
+  }
+}
+/* ---------- FOOD MENU FULL SCREEN ---------- */
+.menu-header {
+  width: 100%;
+  padding: 50px 60px 35px;
+  background: linear-gradient(135deg, #ff7a18, #ff9f1a);
+  color: #fff;
+}
+
+.menu-header h2 {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.menu-subtitle {
+  margin-top: 8px;
+  font-size: 16px;
+  opacity: 0.95;
+}
+
+/* Food Section */
+.food-section {
+  min-height: calc(100vh - 160px);
+  width: 100%;
+  padding: 50px 60px;
+  background: linear-gradient(120deg, #fff5ec, #ffe2c6);
+}
+
+/* Grid Layout */
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 35px;
+}
+
+/* Food Card */
+.food {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.food:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.22);
+}
+
+/* Food Image (generic look) */
+.food::before {
+  content: "";
+  display: block;
+  height: 190px;
+  background-image: url("https://images.unsplash.com/photo-1604908177522-4327c18b1c59");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Food Content */
+.food h3 {
+  padding: 20px 20px 6px;
+  font-size: 20px;
+  color: #222;
+}
+
+.food p {
+  padding: 0 20px;
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 16px;
+}
+
+/* Order Button */
+.food button {
+  width: calc(100% - 40px);
+  margin: 0 20px 22px;
+  padding: 12px;
+  background: linear-gradient(135deg, #ff7a18, #ff9f1a);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.food button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 22px rgba(255, 122, 24, 0.45);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .menu-header {
+    padding: 35px 20px 25px;
+  }
+
+  .menu-header h2 {
+    font-size: 28px;
+  }
+
+  .food-section {
+    padding: 35px 20px;
+  }
+}
+/* ---------- ADMIN PAGE FULL SCREEN ---------- */
+.admin-page {
+  min-height: 100vh;
+  width: 100%;
+  padding: 40px 60px;
+  background: linear-gradient(120deg, #fff5ec, #ffe2c6);
+}
+
+/* Toggle buttons */
+.admin-toggle {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+.admin-toggle button {
+  padding: 10px 26px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #ff7a18, #ff9f1a);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.admin-toggle button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(255, 122, 24, 0.4);
+}
+
+/* Section titles */
+.admin-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2d2d2d;
+  margin-bottom: 25px;
+}
+
+/* Orders grid */
+.admin-orders {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+/* Order card */
+.admin-order-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  padding: 22px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.admin-order-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.22);
+}
+
+.admin-order-card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.admin-order-card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+/* Action buttons */
+.admin-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.admin-actions button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.admin-actions .confirm {
+  background: #27ae60;
+  color: #fff;
+}
+
+.admin-actions .cancel {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.admin-actions button:hover {
+  transform: scale(1.05);
+}
+
+/* Status badge (history section) */
+.status {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status.confirmed {
+  background: #c8f7c5;
+  color: #27ae60;
+}
+
+.status.cancelled {
+  background: #f8c4c4;
+  color: #c0392b;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .admin-page {
+    padding: 30px 20px;
+  }
+
+  .admin-title {
+    font-size: 24px;
+  }
+}
+.welcome-text {
+  font-size: 20px;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 10px;
+}
+/* ---------- TOP BAR ---------- */
+.top-bar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+.logout-btn {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.logout-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(231, 76, 60, 0.4);
+}
+.food img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 14px 14px 0 0;
+}
+/* -------- FIX SCROLL ISSUE -------- */
+
+/* Stop full page scroll */
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Menu layout full height */
+.menu-layout {
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Left side fixed */
+.menu-sidebar {
+  height: 100vh;
+}
+
+/* Right side scroll only */
+.food-section {
+  height: 100vh;
+  overflow-y: auto;
+  padding-bottom: 40px;
+}
+/* ---------- FOOD CARD COMPACT SIZE ---------- */
+.food {
+  padding: 0;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* Reduce image height */
+.food img {
+  width: 100%;
+  height: 140px;   /* 👈 before ~180px */
+  object-fit: cover;
+  border-radius: 16px 16px 0 0;
+}
+
+/* Reduce text spacing */
+.food h3 {
+  font-size: 16px;
+  margin: 10px 14px 4px;
+}
+
+.food p {
+  font-size: 14px;
+  margin: 0 14px 10px;
+}
+
+/* Button compact */
+.food button {
+  margin: 0 14px 14px;
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 10px;
+}
+/* ---------- SMOOTH SCROLL FIX ---------- */
+.food-section {
+  height: 100vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+  padding-bottom: 30px;
+}
+/* Smooth scrollbar (optional) */
+.food-section::-webkit-scrollbar {
+  width: 8px;
+}
+
+.food-section::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,0.25);
+  border-radius: 10px;
+}
+
+.food-section::-webkit-scrollbar-track {
+  background: transparent;
+}
+/* ---------- IMAGE HEIGHT INCREASE ---------- */
+.food img {
+  height: 300px;              /* 👈 image height increased */
+  object-fit: cover;
+}
+
+/* ---------- WHITE CARD CONTENT HEIGHT REDUCE ---------- */
+.food h3 {
+  margin: 8px 14px 4px;       /* 👈 top/bottom gap reduced */
+  font-size: 16px;
+}
+
+.food p {
+  margin: 0 14px 8px;         /* 👈 price spacing reduced */
+  font-size: 14px;
+}
+
+.food button {
+  margin: 0 14px 12px;        /* 👈 button area tightened */
+  padding: 9px;               /* 👈 less height */
+  font-size: 14px;
+}
+/* -------- REMOVE EXTRA WHITE SPACE ABOVE FOOD IMAGE -------- */
+.food {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+/* Make image start exactly from top */
+.food img {
+  display: block;
+  margin-top: 0 !important;
+}
+
+/* If any pseudo spacing exists */
+.food::before {
+  display: none !important;
+}

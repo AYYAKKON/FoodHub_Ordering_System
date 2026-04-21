@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Orders</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="admin-page">
+  <div class="top-bar">
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </div>
+
+    <!-- Top Buttons -->
+    <div class="admin-toggle">
+      <button onclick="showPending()">Pending Orders</button>
+      <button onclick="showHistory()">Order History</button>
+    </div>
+
+    <!-- Pending Orders -->
+    <div id="pendingSection">
+      <h2 class="admin-title">Pending Orders</h2>
+      <div id="orders" class="admin-orders"></div>
+    </div>
+
+    <!-- Order History -->
+    <div id="historySection" style="display:none;">
+      <h2 class="admin-title">Order History</h2>
+      <div id="orderHistory" class="admin-orders"></div>
+    </div>
+
+  </div>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

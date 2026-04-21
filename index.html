@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Food Order - Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="login-box" id="loginBox">
+  <h2>Login</h2>
+
+  <input type="email" id="loginEmail" placeholder="Email">
+  <input type="password" id="loginPassword" placeholder="Password">
+
+  <button onclick="login()">Login</button>
+
+  <p class="link">
+  Don't have an account?
+  <span onclick="showRegister()">Create New Account</span>
+</p>
+
+
+</div>
+
+<!-- REGISTER -->
+<div class="login-box" id="registerBox" style="display:none;">
+  <h2>Create Account</h2>
+
+  <input type="text" id="name" placeholder="Full Name">
+  <input type="text" id="phone" placeholder="Phone Number">
+  <input type="email" id="regEmail" placeholder="Email">
+  <input type="password" id="regPassword" placeholder="Password">
+
+  <button onclick="register()">Register</button>
+
+  <p class="link" onclick="showLogin()">Already have account? Login</p>
+</div>
+
+<script type="module" src="js/auth.js"></script>
+</body>
+</html>

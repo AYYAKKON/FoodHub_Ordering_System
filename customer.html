@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Select Hotel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="customer-page">
+
+      <div class="top-bar">
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </div>
+  
+    <!-- Welcome text -->
+    <h3 class="welcome-text" id="welcomeUser"></h3>
+
+    <h2 class="page-title">Choose Your Restaurant</h2>
+    <p class="page-subtitle">Select a hotel to explore delicious food</p>
+
+    <div class="history-btn-wrap">
+      <button class="history-btn" onclick="goToHistory()">Order History</button>
+    </div>
+
+    <div class="hotel-container">
+
+     <div class="hotel-card" onclick="selectHotel('Udhayam')">
+  <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9" alt="The Grant Vista">
+  <div class="hotel-info">
+    <h3>The Grant Vista</h3>
+    <p>South Indian • Non-Veg</p>
+  </div>
+</div>
+
+<div class="hotel-card" onclick="selectHotel('Amsavalli')">
+  <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1" alt="The Plaza Hotel">
+  <div class="hotel-info">
+    <h3>The Plaza Hotel</h3>
+    <p>South Indian • Non-Veg</p>
+  </div>
+</div>
+
+
+    </div>
+  </div>
+
+  <!-- IMPORTANT: module -->
+  <script type="module" src="js/customer.js"></script>
+</body>
+</html>
